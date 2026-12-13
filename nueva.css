@@ -529,3 +529,40 @@ select{width:100%;min-height:52px;padding:var(--space-sm) var(--space-md);border
   .js .mesa .casilla .visto path{stroke-dashoffset:0}
   .js .nudo:not(.atado) path{stroke-dashoffset:0}
 }
+
+/* Feedback 2 de Itziar (10/12): menos recuadros y menos "pinta de IA". Plano, editorial, con aire. */
+/* Portada: el formulario se queda, pero plano: sin montón, sin inclinaciones exageradas ni profundidad */
+.mesa>*{transform:none!important}
+.foto-mesa{padding:0;border-radius:2px;box-shadow:none;rotate:0deg}
+.foto-mesa img{border-radius:2px}
+.hoja{padding-bottom:2.2em;min-height:0;rotate:0deg;box-shadow:0 1px 0 var(--color-rule-2),0 18px 40px -28px #4a321840;border:1px solid var(--color-rule)}
+/* Servicios: lista sobre la página, sin hoja ni membrete; solo el + que se vuelve x */
+.lista{background:none;box-shadow:none;padding:0;border-top:1px solid var(--color-print);border-bottom:1px solid var(--color-rule-2)}
+.lista details.grupo:first-of-type{border-top:0}
+.grupo summary i{width:18px;height:18px}
+.fila{margin-inline:0;padding-inline:0;border-radius:0}
+.fila:hover{background:none}
+.fila:hover .fila-nombre{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+/* Cómo trabajamos: los pasos como columnas de texto con una línea arriba, sin fichas ni iconos */
+#proceso .pasos{column-gap:var(--space-xl)}
+#proceso .pasos li{background:none;box-shadow:none;border-radius:0;rotate:0deg!important;margin-top:0!important;padding:var(--space-lg) 0 0;border-top:1px solid var(--color-rule-strong)}
+#proceso .pasos .paso-num{font-size:var(--text-2xl);font-weight:500;color:var(--color-accent);margin-bottom:var(--space-sm)}
+/* Sobre nosotros: la foto de Itziar grande a la izquierda */
+#sobre .yo{align-items:start}
+#sobre .yo-foto{grid-column:1/span 5;padding:0;rotate:0deg;box-shadow:none;background:none;margin:0}
+#sobre .yo-foto img{width:100%;max-width:400px;aspect-ratio:2/3;object-fit:cover;object-position:50% 20%;border-radius:2px;filter:none}
+#sobre .yo-foto figcaption{margin-top:var(--space-sm);font-size:var(--text-sm);color:var(--color-muted)}
+#sobre .yo-texto{grid-column:7/span 6}
+.quien{display:grid;gap:var(--space-md);margin-top:var(--space-lg);padding-top:var(--space-lg);border-top:1px solid var(--color-rule-2)}
+.quien strong{color:var(--color-ink)}
+.titulos{display:block;margin-top:0}
+.titulos li{background:none;box-shadow:none;border-radius:0;rotate:0deg!important;padding:var(--space-xs) 0;font-weight:500;color:var(--color-muted);border-bottom:1px solid var(--color-rule)}
+.titulos li:last-child{border-bottom:0}
+/* Preguntas: sin hoja ni ficha */
+.preguntas-lista{background:none;box-shadow:none;padding:0;border-top:1px solid var(--color-print)}
+.preguntas-lista details:first-child{border-top:0}
+.ficha-duda{background:none;box-shadow:none;padding:0;rotate:0deg;border-top:0}
+.ficha-duda:hover{rotate:0deg;box-shadow:none}
+@media (max-width:60rem){#sobre .yo-foto,#sobre .yo-texto{grid-column:1/-1}#sobre .yo-foto img{max-width:320px}#proceso .pasos li{padding:var(--space-md) 0 0}}
+/* El hilo respira por encima de los pasos, sin cruzar sus líneas */
+@media (min-width:60.01rem){#proceso .cordel{padding-top:5rem}}

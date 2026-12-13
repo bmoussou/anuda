@@ -6,7 +6,7 @@
 <header class="barra"><div class="container barra-dentro">
   <a class="marca" href="./"><img src="logo.webp" alt="Anuda" width="500" height="167"></a>
   <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-raya" aria-hidden="true"></span>Menú</button>
-  <nav id="menu" aria-label="Principal"><a href="#servicios">Servicios</a><a href="#proceso">Cómo trabajamos</a><a href="#sobre">Sobre mí</a><a href="#dudas">Dudas</a></nav>
+  <nav id="menu" aria-label="Principal"><a href="#servicios">Servicios</a><a href="#proceso">Cómo trabajamos</a><a href="#sobre">Nosotros</a><a href="#dudas">Dudas</a></nav>
   <a class="boton boton-tinta boton-s" href="reserva.html">Reservar cita</a>
 </div></header>
 
@@ -19,14 +19,12 @@
     <ul class="confianza"><li><svg class="visto" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.9 6.1-6.6"/></svg>100 % online</li><li><svg class="visto" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.9 6.1-6.6"/></svg>Respuesta en 48 h máximo</li><li><svg class="visto" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.9 6.1-6.6"/></svg>En lenguaje sencillo</li></ul>
   </div>
   <div class="mesa" aria-hidden="true">
-  <div class="papel ficha"><p class="ficha-titulo">Consulta inicial</p><p>Por videollamada, sin desplazarte.</p><p class="ficha-dato">Respuesta en 48 h máximo</p></div>
   <div class="foto-mesa"><img src="foto-pasaporte.webp" alt="" width="1450" height="1085"></div>
-  <div class="papel monton m1"></div><div class="papel monton m2"></div>
-  <div class="papel hoja"><svg class="clip" viewBox="0 0 24 64" aria-hidden="true"><path d="M8 54V14a6 6 0 0 1 12 0v40a9 9 0 0 1-18 0V20"/></svg>
+  <div class="papel hoja">
     <div class="hoja-cabeza"><img src="logo.webp" alt="" width="500" height="167"><span>Tu expediente</span></div>
     <p class="hoja-titulo">Solicitud de nacionalidad española</p>
     <ul class="hoja-lista"><li style="--i:0"><span class="casilla"><svg class="visto" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.9 6.1-6.6"/></svg></span>Certificado de nacimiento</li><li style="--i:1"><span class="casilla"><svg class="visto" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.9 6.1-6.6"/></svg></span>Antecedentes penales</li><li style="--i:2"><span class="casilla"><svg class="visto" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.9 6.1-6.6"/></svg></span>Certificado de empadronamiento</li><li style="--i:3"><span class="casilla"><svg class="visto" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.9 6.1-6.6"/></svg></span>Exámenes CCSE y DELE, o su dispensa</li><li style="--i:4"><span class="casilla"><svg class="visto" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.9 6.1-6.6"/></svg></span>Formulario de solicitud</li></ul>
-    <div class="sello">Presentada</div>
+
   </div>
 </div>
 </div></section>
@@ -37,12 +35,12 @@
     <p class="lead">Sabemos que estos trámites pueden ser abrumadores. Por eso escuchamos tu historia con calma y trazamos contigo una ruta clara.</p>
     <p class="nota-tasas">Los precios no incluyen las tasas administrativas de cada trámite.</p>
   </div>
-  <div class="papel lista"><div class="membrete"><img src="logo.webp" alt="" width="500" height="167" loading="lazy"><span>Servicios y precios</span></div>
-    <details class="grupo" name="servicios"><summary><span class="grupo-nombre">Consulta inicial</span><span class="grupo-resumen">1 servicio</span><i aria-hidden="true"></i></summary><ul class="filas"><li><a class="fila" href="reserva.html?servicio=consulta">
+  <div class="lista">
+    <details class="grupo" name="servicios"><summary><span class="grupo-nombre">Consulta inicial</span><i aria-hidden="true"></i></summary><ul class="filas"><li><a class="fila" href="reserva.html?servicio=consulta">
   <span class="fila-nombre">Consulta inicial personalizada</span>
   <span class="fila-texto">Revisamos tu situación migratoria, resolvemos dudas y diseñamos un plan de acción a tu medida. Por videollamada, sin que tengas que desplazarte.</span>
   <span class="fila-precio sin-precio">Precio a consultar</span>
-  <span class="boton boton-carta boton-s fila-accion">Reservar</span></a></li></ul></details><details class="grupo" name="servicios" open><summary><span class="grupo-nombre">Nacionalidad</span><span class="grupo-resumen">2 servicios</span><i aria-hidden="true"></i></summary><ul class="filas"><li><a class="fila" href="reserva.html?servicio=nacionalidad">
+  <span class="boton boton-carta boton-s fila-accion">Reservar</span></a></li></ul></details><details class="grupo" name="servicios" open><summary><span class="grupo-nombre">Nacionalidad</span><i aria-hidden="true"></i></summary><ul class="filas"><li><a class="fila" href="reserva.html?servicio=nacionalidad">
   <span class="fila-nombre">Nacionalidad española</span>
   <span class="fila-texto">Preparamos y presentamos toda la documentación necesaria, cuidando cada requisito para maximizar tus posibilidades de éxito.</span>
   <span class="fila-precio num">250 €</span>
@@ -50,7 +48,7 @@
   <span class="fila-nombre">Dispensa de los exámenes CCSE y DELE</span>
   <span class="fila-texto">Si tienes dificultades para realizar los exámenes de nacionalidad, preparamos tu solicitud de dispensa y te acompañamos durante todo el proceso.</span>
   <span class="fila-precio num">120 €</span>
-  <span class="boton boton-carta boton-s fila-accion">Reservar</span></a></li></ul></details><details class="grupo" name="servicios"><summary><span class="grupo-nombre">Extranjería</span><span class="grupo-resumen">3 servicios</span><i aria-hidden="true"></i></summary><ul class="filas"><li><a class="fila" href="reserva.html?servicio=nie">
+  <span class="boton boton-carta boton-s fila-accion">Reservar</span></a></li></ul></details><details class="grupo" name="servicios"><summary><span class="grupo-nombre">Extranjería</span><i aria-hidden="true"></i></summary><ul class="filas"><li><a class="fila" href="reserva.html?servicio=nie">
   <span class="fila-nombre">Solicitud de NIE</span>
   <span class="fila-texto">Te ayudamos a obtener tu NIE, preparando la documentación y los formularios necesarios.</span>
   <span class="fila-precio sin-precio">Precio a consultar</span>
@@ -69,31 +67,31 @@
 <section class="seccion mesa-fondo" id="proceso"><div class="container">
   <div class="rejilla cabeza"><h2>Cómo trabajamos</h2><p class="lead">Unir, conectar y crear vínculos.</p></div>
   <div class="cordel"><svg class="nudo" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-20 70C140 40 260 120 420 96s170-60 190-24c22 40-56 66-70 30s60-62 110-38 160 70 330 30 180-40 260-30"/></svg>
-  <ol class="pasos"><li class="papel" style="--i:0"><div class="paso-cabeza"><svg class="paso-icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12.5" rx="2"/><circle cx="12" cy="9.6" r="2.4"/><path d="M8 17c.7-2 2.2-3 4-3s3.3 1 4 3M9 20.5h6"/></svg><span class="paso-num">01</span></div><h3>Escuchamos tu historia</h3><p>Una videollamada para revisar tu situación y resolver tus dudas.</p></li><li class="papel" style="--i:1"><div class="paso-cabeza"><svg class="paso-icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="5.5" r="2"/><path d="M7.5 18.5H14a3.2 3.2 0 0 0 0-6.4h-4a3.2 3.2 0 0 1 0-6.4h6.5" stroke-dasharray="2.2 2.4"/></svg><span class="paso-num">02</span></div><h3>Trazamos la ruta</h3><p>Un plan de acción a tu medida, explicado en lenguaje sencillo.</p></li><li class="papel" style="--i:2"><div class="paso-cabeza"><svg class="paso-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3h7.5l4 4v14h-11.5z"/><path d="M14 3v4h4"/><path d="m9.3 14.2 2 2 3.6-4.2"/></svg><span class="paso-num">03</span></div><h3>Preparamos tu solicitud</h3><p>Nos pasas tu documentación, firmas la autorización y cuidamos cada requisito.</p></li><li class="papel" style="--i:3"><div class="paso-cabeza"><svg class="paso-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/><path d="M12 3v2"/></svg><span class="paso-num">04</span></div><h3>Te mantenemos al tanto</h3><p>Seguimos a tu lado para que no camines solo.</p></li></ol></div>
+  <ol class="pasos"><li style="--i:0"><span class="paso-num">01</span><h3>Escuchamos tu historia</h3><p>Una videollamada para revisar tu situación y resolver tus dudas.</p></li><li style="--i:1"><span class="paso-num">02</span><h3>Trazamos la ruta</h3><p>Un plan de acción a tu medida, explicado en lenguaje sencillo.</p></li><li style="--i:2"><span class="paso-num">03</span><h3>Preparamos tu solicitud</h3><p>Nos pasas tu documentación, firmas la autorización y cuidamos cada requisito.</p></li><li style="--i:3"><span class="paso-num">04</span><h3>Te mantenemos al tanto</h3><p>Seguimos a tu lado para que no camines solo.</p></li></ol></div>
 </div></section>
 
 <section class="seccion" id="sobre"><div class="container rejilla yo">
-  <figure class="papel yo-foto"><img src="foto-agenda.webp" alt="Agenda y taza sobre una mesa" width="1448" height="1086" loading="lazy" decoding="async"></figure>
+  <figure class="yo-foto"><img src="itziar.webp" alt="Itziar García, fundadora de Anuda" width="300" height="450" loading="lazy" decoding="async"><figcaption>Itziar García, fundadora de Anuda</figcaption></figure>
   <div class="yo-texto">
-    <div class="firma"><img class="retrato" src="itziar.webp" alt="Itziar García, fundadora de Anuda" width="300" height="450" loading="lazy" decoding="async"><div><h2>Hola, soy Itziar</h2><p class="firma-cargo">Fundadora de Anuda</p></div></div>
+    <h2>Sobre nosotros</h2>
     <p class="lead">Anuda nace del significado de un nudo: unir, conectar y crear vínculos.</p>
     <dl class="porque">
-      <div><dt>Por qué la creé</dt><dd>Soy graduada en Derecho y siempre lo he entendido como una herramienta para ayudar a las personas. Detrás de cada trámite hay un proyecto de vida.</dd></div>
-      <div><dt>Qué busca</dt><dd>Que el camino hacia la nacionalidad sea más accesible, sencillo y humano, desde la escucha y el compromiso.</dd></div>
+      <div><dt>Por qué existimos</dt><dd>Entendemos el Derecho como una herramienta para ayudar a las personas. Detrás de cada trámite hay un proyecto de vida, y así lo tratamos.</dd></div>
+      <div><dt>Qué buscamos</dt><dd>Que el camino hacia la nacionalidad sea más accesible, sencillo y humano, desde la escucha y el compromiso.</dd></div>
     </dl>
-    <p class="porque-frase">Quiero acompañarte mientras construyes tu futuro, sin olvidar de dónde vienes.</p>
-    <ul class="titulos"><li class="papel">Graduada en Derecho</li><li class="papel">Mediadora intercultural</li><li class="papel">Mediadora civil, mercantil y familiar</li><li class="papel">Máster de acceso a la Abogacía y Procura</li></ul>
+    <p class="porque-frase">Queremos acompañarte mientras construyes tu futuro, sin olvidar de dónde vienes.</p>
+    <div class="quien"><p><strong>Soy Itziar</strong>, fundadora de Anuda.</p>
+    <ul class="titulos"><li>Graduada en Derecho</li><li>Mediadora intercultural</li><li>Mediadora civil, mercantil y familiar</li><li>Máster de acceso a la Abogacía y Procura</li></ul></div>
   </div>
 </div></section>
 
 <section class="seccion arena" id="dudas"><div class="container rejilla preguntas">
-  <div class="preguntas-lado"><h2>Preguntas frecuentes</h2><a class="papel ficha-duda" href="#contacto"><span>¿Tu duda no está aquí?</span><span class="ficha-duda-accion">Escríbenos</span></a></div>
-  <div class="papel preguntas-lista"><details name="d"><summary>¿Qué tendré que enviaros?<i aria-hidden="true"></i></summary><p>Antes de preparar la solicitud te pediremos tu documentación y que firmes una autorización para presentarla en tu nombre. En la consulta te decimos exactamente qué necesitas.</p></details><details name="d"><summary>¿Tengo que desplazarme?<i aria-hidden="true"></i></summary><p>No. La consulta se hace por videollamada, desde casa.</p></details><details name="d"><summary>¿Cuándo me responderéis?<i aria-hidden="true"></i></summary><p>Nos pondremos en contacto en un plazo máximo de 48 horas para concretar la cita.</p></details><details name="d"><summary>¿Los precios incluyen las tasas?<i aria-hidden="true"></i></summary><p>Incluyen los impuestos aplicables, pero no las tasas administrativas ni los gastos de terceros.</p></details><details name="d"><summary>¿Podéis garantizar una resolución favorable?<i aria-hidden="true"></i></summary><p>No. La resolución corresponde exclusivamente a los organismos competentes.</p></details></div>
+  <div class="preguntas-lado"><h2>Preguntas frecuentes</h2><a class="ficha-duda" href="#contacto"><span>¿Tu duda no está aquí?</span><span class="ficha-duda-accion">Escríbenos</span></a></div>
+  <div class="preguntas-lista"><details name="d"><summary>¿Qué tendré que enviaros?<i aria-hidden="true"></i></summary><p>Antes de preparar la solicitud te pediremos tu documentación y que firmes una autorización para presentarla en tu nombre. En la consulta te decimos exactamente qué necesitas.</p></details><details name="d"><summary>¿Tengo que desplazarme?<i aria-hidden="true"></i></summary><p>No. La consulta se hace por videollamada, desde casa.</p></details><details name="d"><summary>¿Cuándo me responderéis?<i aria-hidden="true"></i></summary><p>Nos pondremos en contacto en un plazo máximo de 48 horas para concretar la cita.</p></details><details name="d"><summary>¿Los precios incluyen las tasas?<i aria-hidden="true"></i></summary><p>Incluyen los impuestos aplicables, pero no las tasas administrativas ni los gastos de terceros.</p></details><details name="d"><summary>¿Podéis garantizar una resolución favorable?<i aria-hidden="true"></i></summary><p>No. La resolución corresponde exclusivamente a los organismos competentes.</p></details></div>
 </div></section>
 
 <section class="seccion mesa-fondo" id="contacto"><div class="container rejilla reserva">
   <div class="reserva-lado"><h2>Reserva tu cita</h2><p class="lead">Cuéntanos tu historia y buscamos juntos la mejor solución para ti. Te respondemos en un máximo de 48 horas.</p>
-    <div class="te-responde"><img src="itziar.webp" alt="" width="300" height="450" loading="lazy" decoding="async"><p><strong>Te responde Itziar</strong><span>Fundadora de Anuda</span></p></div>
     <ul class="vias">
         <li><a href="mailto:anudanacionalidad@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span><small>Correo</small>anudanacionalidad@gmail.com</span></a></li>
         <li><a href="https://www.instagram.com/anuda_es" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg><span><small>Instagram</small>@anuda_es</span></a></li>
