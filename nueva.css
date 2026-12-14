@@ -423,10 +423,9 @@ nav a:hover,nav a.actual{background:none;color:var(--color-ink);text-decoration:
 .mesa-fondo :is(.carta-lado,.reserva-lado) .vias svg{background:var(--color-paper);box-shadow:none}
 .porque-frase{font-weight:500}
 @media (max-width:60rem){.barra nav#menu{background:var(--color-paper)}}
-/* Estilo EAC (lo pide Itziar): titular fino con una sola palabra en MAYÚSCULAS cursivas, y sin fotos generadas.
+/* Estilo EAC (lo pide Itziar): titular fino y sin fotos generadas.
  * La portada se queda con el texto y la hoja del expediente, con aire alrededor. */
 .portada-texto h1{font-weight:300;letter-spacing:-.02em}
-.portada-texto h1 em{font-style:italic;font-synthesis:style;font-weight:400;text-transform:uppercase;letter-spacing:-.01em;font-size:.86em}
 .h1-coda{font-weight:300}
 .mesa{height:auto;display:grid;place-items:center}
 .mesa>*{position:static}
@@ -453,11 +452,10 @@ nav a:hover,nav a.actual{background:none;color:var(--color-ink);text-decoration:
 .js .hilo-portada path{animation:hilo-ata 2.6s .4s var(--ease-out) both}
 @keyframes hilo-ata{0%{stroke-dasharray:1;stroke-dashoffset:1}99%{stroke-dasharray:1;stroke-dashoffset:0}100%{stroke-dasharray:none}}
 
-/* Estilo EAC en toda la web (critique de Impeccable, F1/F2): títulos finos y una sola palabra en MAYÚSCULAS cursivas
+/* Estilo EAC en toda la web (critique de Impeccable, F1/F2): títulos finos, sin palabra destacada
  * en portada, "Cómo trabajamos", la frase y la reserva. Los h2 dejan de pesar más que el h1. */
 h2{font-weight:300;letter-spacing:-.02em}
 h3{font-weight:500}
-:is(h1,h2,.frase-eac p) em{font-style:italic;font-synthesis:style;font-weight:400;text-transform:uppercase;letter-spacing:-.01em;font-size:.86em}
 /* "Cómo trabajamos" como un post: cabecera centrada, sin segundo hilo */
 #proceso .cabeza{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;row-gap:var(--space-sm)}
 #proceso .cabeza>*{grid-column:1/-1}
