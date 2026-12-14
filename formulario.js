@@ -4,6 +4,20 @@ const opcion = [...document.querySelectorAll("#servicio option")].find((o) => o.
 if (opcion) opcion.selected = true;
 document.querySelectorAll('input[name="Servicio"][type="checkbox"]').forEach((c) => { if (c.dataset.id === pedido) c.checked = true; });
 
+// En la portada, "Pedir cita" de cada servicio marca ese servicio y baja al formulario sin recargar
+const formAqui = document.querySelector("#contacto form");
+if (formAqui) document.querySelectorAll('a[href^="?servicio="]').forEach((a) => {
+  a.addEventListener("click", (e) => {
+    const id = new URL(a.href).searchParams.get("servicio");
+    const casilla = formAqui.querySelector(`input[name="Servicio"][data-id="${CSS.escape(id)}"]`);
+    if (!casilla) return;
+    e.preventDefault();
+    casilla.checked = true;
+    document.querySelector("#contacto").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    formAqui.querySelector("input[name=Nombre]")?.focus({ preventScroll: true });
+  });
+});
+
 // Envío real con EmailJS, como en la web de Joan: el mensaje le llega a Itziar a su correo.
 // Rellenar con los datos de la cuenta de EmailJS de Anuda (servicio conectado a su Gmail y su plantilla).
 // Provisional: cuenta de EmailJS de Bilal (plantilla "Anuda - formulario web"). Cambiar por la de Itzi cuando la tenga.
@@ -15,6 +29,8 @@ document.querySelectorAll("form[data-email]").forEach((form) => {
   const boton = form.querySelector("button");
   const aviso = form.querySelector(".enviado");
   const textoBoton = boton?.textContent;
+  const avisoServicio = form.querySelector(".aviso-campo");
+  form.addEventListener("change", (e) => { if (e.target.name === "Servicio" && avisoServicio) avisoServicio.hidden = true; });
   const avisar = (html, error = false) => {
     if (!aviso) return;
     aviso.innerHTML = html;
@@ -31,7 +47,10 @@ document.querySelectorAll("form[data-email]").forEach((form) => {
     const datos = Object.fromEntries([...fd].filter(([k]) => k !== "web"));
     datos.Servicio = fd.getAll("Servicio").join(", ");
     if (form.querySelector('input[name="Servicio"][type="checkbox"]') && !datos.Servicio) {
-      avisar("Marca al menos un servicio.", true);
+      const primera = form.querySelector('input[name="Servicio"]');
+      if (avisoServicio) { avisoServicio.textContent = "Marca al menos una opción. Si no lo tienes claro, elige «No sé cuál necesito»."; avisoServicio.hidden = false; }
+      else avisar("Marca al menos una opción.", true);
+      primera?.focus();
       return;
     }
     if (datos.Telefono) datos.Mensaje = `Teléfono: ${datos.Telefono}
@@ -68,7 +87,7 @@ ${datos.Mensaje || ""}`;
       if (!r.ok) throw new Error(await r.text());
       form.reset();
       boton.textContent = "Mensaje enviado";
-      avisar(`Gracias${nombre ? ", " + limpio(nombre) : ""}. Hemos recibido tu mensaje y te responderemos en un máximo de 48 horas.`);
+      avisar(`Gracias${nombre ? ", " + limpio(nombre) : ""}. Hemos recibido tu mensaje. Te escribiremos desde ${form.dataset.email} en un máximo de 48 horas para concretar la videollamada; si no lo ves, mira en la carpeta de spam.`);
       form.closest(".papel, .contacto-form")?.classList.add("sellada");
     } catch {
       boton.disabled = false;

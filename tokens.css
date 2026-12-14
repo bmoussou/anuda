@@ -10,13 +10,14 @@
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
 
   /* Anuda sobre el material de Coral: papel cálido, una luz desde la izquierda, tinta violeta de sello */
-  --color-paper: #f7f2eb; --color-paper-2: #efe8df; --color-paper-3: #e7dfd4;
-  --color-ink: #4a3018; --color-ink-2: #583b1f; --color-muted: #6b5a49;
-  --color-rule: #e1d7cb; --color-rule-2: #cbbdad; --color-rule-strong: #8c7a68;
-  --color-accent: #5d5680; --color-accent-ink: #f7f2eb; --color-focus: #5d5680;
-  --color-cotton: #fdfbf7; --color-desk: #ebe2d6; --color-print: #33241a;
-  --color-board: #583b1f; --color-board-2: #6f4c2b; --color-board-type: #f3ece3; --color-board-muted: #d6cabd;
-  --color-lila: #c2bfcb; --color-lila-hondo: #b3afc0; --color-sobre-lila: #4b3f37; --sombra-ventana-lila: #2e244a14; --luz-lila: #e4e1ea; --sombra-barra: 0 8px 24px -18px #4a321866; --color-lila-claro: #e9e7f0; --color-sello: #5d5680; --madera: #c8a27c; --madera-2: #a57d58; --sombra-ventana: #38260f17; --luz-ventana: #fffaf033; --color-hecho: #5d5680;
+  /* Paleta medida de @eac.psicologia (la referencia de Itzíar): yeso cálido, greige claro, taupe y casi negro cálido; acento gris azulado */
+  --color-paper: #f1eeec; --color-paper-2: #e8e0d7; --color-paper-3: #dbd2c8;
+  --color-ink: #3f3731; --color-ink-2: #574d45; --color-muted: #61574e;
+  --color-rule: #e0d8ce; --color-rule-2: #c7bcaf; --color-rule-strong: #8f8274;
+  --color-accent: #4f5468; --color-accent-ink: #f1eeec; --color-focus: #4f5468;
+  --color-cotton: #faf7f3; --color-desk: #d3cbc2; --color-print: #2f2925;
+  --color-board: #6b5d50; --color-board-2: #7a6b5d; --color-board-type: #f6f1ea; --color-board-muted: #e6ddd2;
+  --color-lila: #d6cdc2; --color-lila-hondo: #c9bfb3; --color-sobre-lila: #4a413a; --sombra-ventana-lila: #2e244a14; --luz-lila: #ebe5de; --sombra-barra: 0 8px 24px -18px #4a321866; --color-lila-claro: #ece6df; --color-sello: #4f5468; --madera: #c8a27c; --madera-2: #a57d58; --sombra-ventana: #38260f17; --luz-ventana: #fffaf033; --color-hecho: #4f5468;
   --tex-cotton: url("algodon.svg"); --tex-desk: url("fieltro.svg");
   --edge-stock: inset 0 1px 0 #ffffffe6, inset 0 -1px 0 #4a321812, 0 0 0 0.5px #4a321838, 0 1px 0 #4a32181f;
   --cast-stock: 6px 5px 10px -6px #4a32184d; --cast-stock-lift: 12px 10px 18px -8px #4a32184d;
@@ -28,5 +29,5 @@
   --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display); --font-outlier: var(--font-body);
   --radius-card: 8px; --radius-input: 6px; --radius-pill: 999px; --radius-stock: 8px; --rule-hair: 1px;
   --shadow-card: none;
-  --tracking-display: -0.035em; --display-weight: 700;
+  --tracking-display: -0.022em; --display-weight: 500;
 }

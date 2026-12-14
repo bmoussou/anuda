@@ -1,0 +1,6 @@
+# Herramientas y notas internas: no se publican (el repo es público y Pages sirve la raíz)
+.claude/
+.impeccable/
+.playwright-mcp/
+PRODUCT.md
+.DS_Store
